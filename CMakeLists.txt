@@ -1,4 +1,4 @@
-cmake_minimum_required(VERSION 3.19)
+cmake_minimum_required(VERSION 3.31)
 project(qstlseries LANGUAGES CXX)
 
 find_package(Qt6 6.5 REQUIRED COMPONENTS Core Widgets LinguistTools)
@@ -13,6 +13,7 @@ qt_add_executable(qstlseries
     mainwindow.cpp
     mainwindow.h
     mainwindow.ui
+    qstlseries.h qstlseries.cpp
 )
 
 qt_add_translations(
